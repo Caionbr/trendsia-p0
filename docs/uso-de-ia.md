@@ -44,7 +44,7 @@ A IA foi usada como **apoio**: explicar conceitos, propor código e documentaç�
 ### 6. Nível Avançado
 
 - **Tarefa:** tornar configuráveis os parâmetros de geração do LLM, criar os logs sem dados sensíveis, escrever os testes automáticos com respostas simuladas e preparar a validação em ambiente limpo.
-- **Verificação:** 60 testes passando no computador local e dentro da imagem Docker, nova avaliação dos exemplos ([evidencias/avaliacao-avancado.md](../evidencias/avaliacao-avancado.md)) e instalação do zero seguindo só o README ([evidencias/ambiente-limpo.md](../evidencias/ambiente-limpo.md)).
+- **Verificação:** 60 testes passando no computador local e dentro da imagem Docker, nova avaliação dos exemplos ([evidencias/avaliacao-avancado.md](../evidencias/avaliacao-avancado.md)) e instalação a partir do GitHub no Ubuntu, feita pelo autor ([evidencias/ambiente-limpo.md](../evidencias/ambiente-limpo.md)).
 
 ### 7. Documentação
 
