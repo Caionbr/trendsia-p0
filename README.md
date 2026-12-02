@@ -405,7 +405,7 @@ Os testes ignoram o seu `.env`: cada um define só as variáveis de que precisa.
 
 ## Validação em ambiente limpo
 
-A versão final foi instalada do zero, numa pasta nova e com um ambiente virtual novo, seguindo apenas este README. O passo a passo executado, os resultados e os problemas encontrados (com as correções) estão em [evidencias/ambiente-limpo.md](evidencias/ambiente-limpo.md).
+O projeto foi clonado do GitHub, instalado do zero e testado em outra distro do PC (Ubuntu 22.04, no WSL 2). O passo a passo e os resultados estão em [evidencias/ambiente-limpo.md](evidencias/ambiente-limpo.md).
 
 ## Limitações conhecidas
 
