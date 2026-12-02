@@ -41,7 +41,12 @@ A IA foi usada como **apoio**: explicar conceitos, propor código e documentaç�
 - **Tarefa:** separar o código em módulos, tratar os erros com mensagens claras, validar a resposta com pydantic e ajustar o prompt às categorias e urgências definidas pelo autor.
 - **Verificação:** cada erro provocado de propósito ([evidencias/erros-intermediario.md](../evidencias/erros-intermediario.md)) e nova avaliação dos exemplos ([evidencias/avaliacao-intermediario.md](../evidencias/avaliacao-intermediario.md)).
 
-### 6. Documentação
+### 6. Nível Avançado
+
+- **Tarefa:** tornar configuráveis os parâmetros de geração do LLM, criar os logs sem dados sensíveis, escrever os testes automáticos com respostas simuladas e preparar a validação em ambiente limpo.
+- **Verificação:** 60 testes passando no computador local e dentro da imagem Docker, nova avaliação dos exemplos ([evidencias/avaliacao-avancado.md](../evidencias/avaliacao-avancado.md)) e instalação do zero seguindo só o README ([evidencias/ambiente-limpo.md](../evidencias/ambiente-limpo.md)).
+
+### 7. Documentação
 
 - **Tarefa:** atualizar o README e organizar em tabelas os resultados dos testes feitos pelo autor.
 - **Verificação:** leitura completa pelo autor e conferência dos comandos no Windows.
