@@ -8,4 +8,5 @@ __pycache__/
 *.tar
 evidencias/
 docs/
-tests/
+logs/
+.pytest_cache/
