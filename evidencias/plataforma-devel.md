@@ -51,6 +51,24 @@ A mesma imagem, montada com o código do nível Intermediário e com a mesma con
 
 ### Constatações
 
-- **Com o LLM ligado, a plataforma responde em cerca de 2 s**, contra 30 a 75 s no computador local sem GPU. Os cerca de 100 s das outras execuções correspondem ao tempo de o LLM ficar pronto.
+- **Com o LLM ligado, a plataforma responde em cerca de 2 s**, contra 30 a 75 s no computador local sem GPU. As outras execuções levaram cerca de 100 s, provavelmente por causa do carregamento do modelo na primeira chamada.
 - **Enquanto o LLM liga, a plataforma devolve HTTP 502** (Bad Gateway), e não uma falha de conexão. O programa trata esse caso como serviço indisponível. É isso que justifica o `ESPERA_LLM`.
 - Todos os erros aparecem nos Logs como **uma única linha**, sem traceback.
+
+## Nível Avançado na plataforma
+
+Imagem de 232 MB com o código e os testes do nível Avançado. Além da configuração anterior, o portal recebeu `LLM_TEMPERATURE=0`, `LLM_MAX_TOKENS=300` e `LLM_KEEP_ALIVE=10m`. A mensagem usada foi `N gosteui do produto`.
+
+| Teste | Configuração alterada | Resultado nos Logs |
+|---|---|---|
+| Testes automáticos | `RODAR_TESTES=true` | `58 passed` em 0,15 s (Linux, Python 3.12.16) |
+| Isolamento dos testes | `RODAR_TESTES=true` com `LLM_TEMPERATURE=quente` e, depois, com `LLM_MAX_TOKENS=10` | `58 passed` nos dois casos: os testes ignoram as variáveis do ambiente |
+| Triagem com logs | `RODAR_TESTES=false` | `reclamacao` / `alta`; HTTP 200 em 103,0 s; 524 tokens de entrada e 66 de saída |
+| Parâmetro inválido | `LLM_TEMPERATURE=quente` | `falha (ConfiguracaoInvalida): LLM_TEMPERATURE deve ser um número.`, sem enviar requisição ao LLM |
+| Limite de tokens baixo | `LLM_MAX_TOKENS=10` | HTTP 200 em 100,4 s; 10 tokens de saída; `falha (RespostaInesperada): O LLM respondeu fora do formato esperado (a resposta não é um JSON válido). Tente novamente.` |
+
+### Constatações
+
+- **Mesmo resultado nos dois ambientes:** para esta mensagem, o computador local e a plataforma devolveram a mesma classificação, o mesmo resumo, a mesma ação e a mesma contagem de tokens.
+- **O tempo quase não depende do tamanho da resposta:** 103,0 s para 66 tokens e 100,4 s para 10. Isso indica que a espera é dominada por algo anterior à geração, provavelmente o carregamento do modelo.
+- **Privacidade:** os registros do programa não contêm a mensagem, a chave nem a URL. Já o aviso `InsecureRequestWarning`, emitido pela biblioteca urllib3, mostrava o nome do servidor nos Logs. **Correção feita depois destes testes:** o programa silencia esse aviso e registra `verificação do certificado HTTPS desligada`, sem o endereço. A correção foi conferida com um servidor HTTPS local de certificado autoassinado e por dois testes automáticos novos (60 no total). **Novo teste na plataforma:** com a imagem corrigida, os Logs mostraram só o registro próprio, sem o nome do servidor, e a mesma classificação (`reclamacao` / `alta`, HTTP 200 em 102,3 s, 66 tokens de saída).

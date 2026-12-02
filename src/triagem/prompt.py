@@ -9,7 +9,8 @@ Categorias (escolha exatamente uma):
 - frete_entrega: dúvida, antes da compra, sobre custo do frete, prazo de entrega ou regiões atendidas.
 - status_pedido: pergunta sobre um pedido já feito: andamento, envio, rastreamento ou atraso.
 - reclamacao: produto quebrado, danificado, com defeito ou faltando partes, outro problema com um \
-pedido recebido, ou insatisfação clara com o produto.
+pedido recebido, ou insatisfação clara com o produto (por exemplo, "não gostei do produto", mesmo \
+com erros de digitação).
 - saudacao: apenas um cumprimento ("oi", "bom dia"), sem nenhum pedido ou comentário.
 - outro: qualquer outra coisa: elogios, agradecimentos, opiniões neutras ou mistas sobre o produto, \
 parcerias e spam.

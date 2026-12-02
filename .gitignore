@@ -15,6 +15,9 @@ build/
 # Imagem Docker exportada para a plataforma Devel (arquivo grande, gerado localmente)
 *.tar
 
+# Registros (logs) da execução local
+logs/
+
 # Cache do pytest (testes)
 .pytest_cache/
 
