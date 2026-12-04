@@ -4,7 +4,7 @@ Este documento registra, de forma resumida, o uso de ferramentas de Inteligênci
 
 ## Compromisso de autoria
 
-A IA foi usada como **apoio**: explicar conceitos, propor código e documentação e revisar. Todo conteúdo sugerido foi **revisado, testado e aprovado pelo autor**, que define o comportamento do sistema e é capaz de explicar cada parte do projeto.
+A IA foi usada como **apoio**: sugestões de tecnologias, de organização e de formas de trabalhar, e apoio na escrita do código e da documentação. Todo conteúdo sugerido foi **revisado, testado e aprovado pelo autor**, que define o comportamento do sistema e é capaz de explicar cada parte do projeto.
 
 ## Ferramentas utilizadas
 
@@ -18,7 +18,7 @@ A IA foi usada como **apoio**: explicar conceitos, propor código e documentaç�
 
 ### 1. Estrutura do repositório e README inicial
 
-- **Tarefa:** propor a estrutura de pastas e uma primeira versão do README.
+- **Tarefa:** sugestões de estrutura de pastas e apoio na primeira versão do README.
 - **Verificação:** conferência com as regras da formação e revisão do texto pelo autor.
 
 ### 2. Ambiente e LLM local
@@ -33,7 +33,7 @@ A IA foi usada como **apoio**: explicar conceitos, propor código e documentaç�
 
 ### 4. Execução na plataforma Devel
 
-- **Tarefa:** explicar Docker e certificados HTTPS, escrever o `Dockerfile` e o `.dockerignore` e tornar configurável a verificação do certificado (`LLM_VERIFY_SSL`).
+- **Tarefa:** sugestões para empacotar a aplicação com Docker e apoio na escrita do `Dockerfile`, do `.dockerignore` e da verificação configurável do certificado (`LLM_VERIFY_SSL`).
 - **Verificação:** teste da imagem com o Ollama local e execução na plataforma ([evidencias/plataforma-devel.md](../evidencias/plataforma-devel.md)).
 
 ### 5. Código do nível Intermediário
@@ -48,5 +48,5 @@ A IA foi usada como **apoio**: explicar conceitos, propor código e documentaç�
 
 ### 7. Documentação
 
-- **Tarefa:** atualizar o README e organizar em tabelas os resultados dos testes feitos pelo autor.
+- **Tarefa:** atualizar o README, organizar em tabelas os resultados dos testes feitos pelo autor e redigir a primeira versão do relatório de execução.
 - **Verificação:** leitura completa pelo autor e conferência dos comandos no Windows.

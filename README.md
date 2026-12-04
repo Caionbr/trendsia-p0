@@ -79,6 +79,7 @@ O projeto usa o **[Ollama](https://ollama.com)** rodando **no próprio computado
 ```
 trendsia-p0/
 ├── README.md             # este arquivo
+├── RELATORIO_EXECUCAO.md # relatório de execução do projeto
 ├── pyproject.toml        # descreve o pacote "triagem" (permite "python -m triagem")
 ├── requirements.txt      # dependências Python, com versões fixas
 ├── .env.example          # modelo das variáveis de ambiente
@@ -106,7 +107,6 @@ trendsia-p0/
 │   └── test_principal.py
 ├── evidencias/           # registros de execução e avaliações
 └── docs/
-    ├── relatorio.md      # relatório principal do projeto
     └── uso-de-ia.md      # declaração de uso de ferramentas de IA
 ```
 
@@ -383,6 +383,11 @@ Desde o Intermediário, nenhuma ação sugerida menciona reembolso. Detalhes em 
 
 ## Testes
 
+O projeto tem dois tipos de teste:
+
+- **Testes reais**, que chamam o LLM: as execuções e as avaliações com mensagens de exemplo descritas em [Resultados](#resultados) e na pasta [evidencias/](evidencias/).
+- **Testes simulados**, automáticos, descritos abaixo.
+
 Os testes automáticos ficam em [tests/](tests/) e usam o **pytest**. **Nenhum teste chama o LLM**: as respostas e os erros do servidor são **simulados** (mock), então os testes rodam em segundos, sempre dão o mesmo resultado e funcionam mesmo sem o Ollama instalado.
 
 Com o ambiente virtual ativo, na pasta do repositório:
@@ -430,7 +435,7 @@ O projeto é entregue em três níveis. Cada nível é marcado por uma **tag** n
 
 ## Documentação
 
-- **Relatório principal:** [docs/relatorio.md](docs/relatorio.md)
+- **Relatório de execução:** [RELATORIO_EXECUCAO.md](RELATORIO_EXECUCAO.md)
 - **Uso de IA no desenvolvimento:** [docs/uso-de-ia.md](docs/uso-de-ia.md)
 - **Avaliação do nível Básico:** [evidencias/avaliacao-basico.md](evidencias/avaliacao-basico.md)
 - **Execução na plataforma Devel:** [evidencias/plataforma-devel.md](evidencias/plataforma-devel.md)
@@ -438,7 +443,7 @@ O projeto é entregue em três níveis. Cada nível é marcado por uma **tag** n
 - **Erros tratados (saídas reais):** [evidencias/erros-intermediario.md](evidencias/erros-intermediario.md)
 - **Avaliação do nível Avançado:** [evidencias/avaliacao-avancado.md](evidencias/avaliacao-avancado.md)
 - **Validação em ambiente limpo:** [evidencias/ambiente-limpo.md](evidencias/ambiente-limpo.md)
-- **Vídeo de apresentação:** (link a definir)
+- **Vídeo de apresentação:** [P0 TrendsIA: triagem de mensagens com LLM](https://youtu.be/el_qcU4pe-c)
 
 ## Autor
 
