@@ -443,7 +443,7 @@ O projeto é entregue em três níveis. Cada nível é marcado por uma **tag** n
 - **Erros tratados (saídas reais):** [evidencias/erros-intermediario.md](evidencias/erros-intermediario.md)
 - **Avaliação do nível Avançado:** [evidencias/avaliacao-avancado.md](evidencias/avaliacao-avancado.md)
 - **Validação em ambiente limpo:** [evidencias/ambiente-limpo.md](evidencias/ambiente-limpo.md)
-- **Vídeo de apresentação:** (link a definir)
+- **Vídeo de apresentação:** [P0 TrendsIA: triagem de mensagens com LLM](https://youtu.be/el_qcU4pe-c)
 
 ## Autor
 
